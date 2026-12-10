@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "crystalhelper",
+  "version": "${version}",
+  "name": "Crystal Helper",
+  "description": "Client-side crystal PvP helper: cooldown/crystal HUD, cleaner explosions, and hit feedback. Shows information only, never acts for you.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.crystalhelper.CrystalHelperClient"]
+  },
+  "mixins": [
+    {
+      "config": "crystalhelper.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
